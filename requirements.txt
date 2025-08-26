@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+numpy==1.26.4
+openpyxl
+openai
+tenacity
+streamlit
+joblib
+XlsxWriter==3.2.5
