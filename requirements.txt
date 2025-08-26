@@ -7,3 +7,7 @@ tenacity
 streamlit
 joblib
 XlsxWriter==3.2.5
+matplotlib
+fuzzywuzzy
+seaborn
+python-Levenshtein
